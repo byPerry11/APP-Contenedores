@@ -148,5 +148,5 @@ Este proyecto está bajo la Licencia MIT. Consulta el archivo `LICENSE` para má
 
 ## 👥 Contacto
 
-**CorzoLabs** — Desarrollo de soluciones logísticas digitales  
+**[CorzoLabs](https://www.linkedin.com/in/eduardo-corzo-25946023a/)** — Desarrollo de software a la medida  
 Abril 2026
