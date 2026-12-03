@@ -37,7 +37,9 @@ Está optimizada para **tablets de 11" en modo Landscape**.
 | **Offline-first** | Base de datos SQLite local (`sqflite`) que permite trabajar sin conexión y sincronizar después. |
 
 ---
+<img width="2560" height="1600" alt="01-lista-contenedores-portrait" src="https://github.com/user-attachments/assets/e1ad6d42-2831-4ec7-9f25-7e1bef55ae22" />
 
+---
 ## 🏗 Stack tecnológico
 
 - **Framework:** Flutter (Dart) — SDK `^3.10.3`
